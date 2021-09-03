@@ -1,5 +1,9 @@
 # Natural Language Processing 
 ## ICE Assignment 1
+### Team Members - Soumya Bhandari, Amanullah Shareef, Syed Araib Karim> > 
+***
+
+
 ### Image url - [Frequency Graph](https://imgur.com/a/EXKAmMQ)
 ### Coding Exercise Questions
 #### Question 1. Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.
