@@ -1,6 +1,6 @@
 # Natural Language Processing 
 ## ICE Assignment 1
-### Team Members - Soumya Bhandari, Amanullah Shareef, Syed Araib Karim> > 
+### Team Members - Soumya Bhandari, Amanullah Shareef, Syed Araib Karim
 ***
 
 
