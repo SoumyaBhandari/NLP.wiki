@@ -23,22 +23,22 @@ Ans - Yes, additional graphs/plots for the frequency distribution are possible. 
 ####      Graph URL -[Bar Plot ](https://imgur.com/a/NOoMzuK)
 
 #### code 
-`import pandas as pd
+`import pandas as pd`
 
-import matplotlib.pyplot as plt
+`import matplotlib.pyplot as plt`
 
-import seaborn as sns
+`import seaborn as sns`
 
-all_fdist = nltk.FreqDist(clean_tokens).most_common(10)
+`all_fdist = nltk.FreqDist(clean_tokens).most_common(10)`
 
-all_fdist = pd.Series(dict(all_fdist))
+`all_fdist = pd.Series(dict(all_fdist))`
 
-fig, ax = plt.subplots(figsize=(7,7))
+`fig, ax = plt.subplots(figsize=(7,7))`
 
-all_plot = sns.barplot(x=all_fdist.index, y=all_fdist.values, ax=ax )
+`all_plot = sns.barplot(x=all_fdist.index, y=all_fdist.values, ax=ax )`
 
-sns.set_theme(style="darkgrid")
+`sns.set_theme(style="darkgrid")`
 
-plt.xticks(rotation=10);`
-#### Output ![bar graph](https://imgur.com/a/NOoMzuK)
+`plt.xticks(rotation=10);`
+`#### Output ![bar graph](https://imgur.com/a/NOoMzuK)`
 
